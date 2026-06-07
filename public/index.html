@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MCGG Builder — Season Select</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="relative overflow-x-hidden">
+  <div class="absolute inset-0 bg-gradient-to-br from-indigo-950/40 via-slate-900 to-purple-950/30 pointer-events-none"></div>
+  <div class="absolute inset-0 opacity-[0.03]" style="background-image: radial-gradient(circle at 25% 25%, #fff 1px, transparent 1px); background-size: 40px 40px;" pointer-events="none"></div>
+
+  <div class="relative container mx-auto px-4 py-20 min-h-screen flex flex-col items-center justify-center">
+    <div class="text-center mb-16 max-w-2xl">
+      <div class="inline-flex items-center gap-2 bg-white/5 border border-white/10 rounded-full px-4 py-1.5 text-xs text-gray-400 mb-6">
+        <i data-lucide="sparkles" class="w-3.5 h-3.5 text-purple-400"></i>
+        Lineup Builder — Community Tool
+      </div>
+      <h1 class="text-5xl md:text-6xl font-extrabold mb-4 tracking-tight">
+        <span class="gradient-text animate-gradient-shift">Magic Chess</span>
+        <span class="text-white"> Go Go</span>
+      </h1>
+      <p class="text-lg text-gray-400">Choose a season to build your ultimate lineup</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-lg w-full">
+      <a href="season.html?s=s3" class="season-card group">
+        <span class="season-icon">⚔️</span>
+        <h2 class="text-xl font-bold mb-1">Season 3</h2>
+        <p class="text-sm text-gray-500 mb-5">Shadowcell, Doomsworn, Aspirants &amp; more</p>
+        <span class="season-btn">Launch Builder</span>
+      </a>
+
+      <div class="season-card disabled">
+        <span class="season-icon">⭐</span>
+        <h2 class="text-xl font-bold mb-1">Season 4</h2>
+        <p class="text-sm text-gray-500 mb-5">Coming soon</p>
+        <span class="season-btn opacity-50">Unavailable</span>
+      </div>
+    </div>
+
+    <p class="mt-16 text-xs text-gray-600">Data sourced from Mobile Legends: Bang Bang Fandom Wiki</p>
+  </div>
+
+  <script>lucide.createIcons()</script>
+</body>
+</html>
